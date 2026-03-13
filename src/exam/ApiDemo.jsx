@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import "./ApiDemo.css";
 
 export default function ApiDemo()
 {
@@ -15,16 +16,16 @@ export default function ApiDemo()
     }, []);
 
   return (
-    <div>
+    <div className="api-demo">
 
-        <h2><u>API Demo     </u></h2>
+        <h2>API Demo</h2>
 
         {
-            error ? <b>{error}</b> :
-            data.length == 0 ?
-            <b>Loading...</b> :
+            error ? <b className="status">{error}</b> :
+            data.length === 0 ?
+            <b className="status">Loading...</b> :
 
-        <table border={1}>
+        <table>
 
             <tr>
                 <th>ID</th>

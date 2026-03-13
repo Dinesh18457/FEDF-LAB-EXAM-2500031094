@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import "./UsersList.css";
 
 export default function UsersList(){
 
@@ -16,11 +17,11 @@ export default function UsersList(){
   },[]);
 
   return(
-    <div>
+    <div className="users-list">
 
       <h2>Registered Teachers</h2>
 
-      <table border={1}>
+      <table>
         <thead>
           <tr>
             <th>S.No</th>
